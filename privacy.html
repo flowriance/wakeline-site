@@ -19,7 +19,7 @@
 <h2>What the app uses and why</h2>
 <table>
 <tr><th>Data</th><th>Purpose</th><th>Where it goes</th></tr>
-<tr><td>Calendar events (title, time, location)</td><td>Find your first appointment and calculate your wake-up time</td><td>Stays on your device</td></tr>
+<tr><td>Calendar events (title, time, location)</td><td>Find the appointment you need to get up for earliest and calculate your wake-up time</td><td>Stays on your device</td></tr>
 <tr><td>Home location (saved once, or an address you type)</td><td>Starting point for travel times</td><td>Stays on your device, except for live travel times below</td></tr>
 <tr><td>Appointment address and home coordinates (Pro only)</td><td>Live travel time</td><td><strong>iPhone:</strong> Apple Maps (Apple's privacy policy applies). <strong>Android:</strong> our routes server, which asks the Google Routes API and stores nothing</td></tr>
 <tr><td>Purchase status and an anonymous app user ID</td><td>Unlock Pro</td><td>RevenueCat and Apple or Google</td></tr>
@@ -27,7 +27,7 @@
 <p>Legal basis: Art. 6(1)(b) GDPR, because the data is needed to provide the app's features you use. We do not sell data or share it with anyone except the services named here, and only for the purpose stated.</p>
 
 <h2>Routes server (Android Pro)</h2>
-<p>For live travel times on Android, the app sends your home coordinates, the appointment address, the travel mode, the arrival time and your anonymous purchase ID to our server at Cloudflare. The server checks that you have Pro, asks Google for the travel time and returns it. It keeps no logs of these requests beyond what Cloudflare needs to run the service.</p>
+<p>For live travel times on Android, the app sends your home coordinates, the appointment address, the travel mode, the arrival time and your anonymous purchase ID to our server, which runs at Cloudflare, Inc. (USA). Like every internet connection, this also transmits your IP address. The server checks your Pro status with RevenueCat, asks Google's Routes API for the travel time and returns it. It stores neither addresses nor coordinates and writes no request logs. To prevent misuse, it counts requests per anonymous purchase ID for one day. Cloudflare and Google are certified under the EU-U.S. Data Privacy Framework, on which transfers to the USA are based.</p>
 
 <h2>Purchases</h2>
 <p>Purchases are handled by Apple or Google. RevenueCat, Inc. (USA) checks your Pro status with an anonymous ID; it receives no name, email or calendar data. Transfers to the USA are covered by the EU Standard Contractual Clauses.</p>
@@ -48,7 +48,7 @@
 <h2>Welche Daten die App nutzt und wofür</h2>
 <table>
 <tr><th>Daten</th><th>Zweck</th><th>Wohin sie gehen</th></tr>
-<tr><td>Kalendertermine (Titel, Zeit, Ort)</td><td>Ersten Termin finden und Weckzeit berechnen</td><td>Bleiben auf deinem Gerät</td></tr>
+<tr><td>Kalendertermine (Titel, Zeit, Ort)</td><td>Den Termin finden, für den du am frühesten aufstehen musst, und die Weckzeit berechnen</td><td>Bleiben auf deinem Gerät</td></tr>
 <tr><td>Wohnort (einmal gespeichert oder als Adresse eingegeben)</td><td>Startpunkt für Fahrzeiten</td><td>Bleibt auf deinem Gerät, außer für Live-Fahrzeiten (unten)</td></tr>
 <tr><td>Terminadresse und Koordinaten des Wohnorts (nur Pro)</td><td>Live-Fahrzeit</td><td><strong>iPhone:</strong> Apple Karten (es gilt Apples Datenschutzerklärung). <strong>Android:</strong> unser Routen-Server, der die Google Routes API fragt und nichts speichert</td></tr>
 <tr><td>Kaufstatus und eine anonyme App-Nutzer-ID</td><td>Pro freischalten</td><td>RevenueCat sowie Apple oder Google</td></tr>
@@ -56,7 +56,7 @@
 <p>Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO, weil die Daten für die Funktionen nötig sind, die du nutzt. Wir verkaufen keine Daten und geben sie nur an die genannten Dienste für den genannten Zweck weiter.</p>
 
 <h2>Routen-Server (Android Pro)</h2>
-<p>Für Live-Fahrzeiten unter Android sendet die App die Koordinaten deines Wohnorts, die Terminadresse, das Verkehrsmittel, die Ankunftszeit und deine anonyme Kauf-ID an unseren Server bei Cloudflare. Der Server prüft, ob du Pro hast, fragt Google nach der Fahrzeit und gibt sie zurück. Er speichert keine Protokolle dieser Anfragen über das hinaus, was Cloudflare für den Betrieb braucht.</p>
+<p>Für Live-Fahrzeiten unter Android sendet die App die Koordinaten deines Wohnorts, die Terminadresse, das Verkehrsmittel, die Ankunftszeit und deine anonyme Kauf-ID an unseren Server, der bei Cloudflare, Inc. (USA) läuft. Wie bei jeder Internetverbindung wird dabei auch deine IP-Adresse übertragen. Der Server prüft bei RevenueCat, ob du Pro hast, fragt die Routes API von Google nach der Fahrzeit und gibt sie zurück. Er speichert weder Adressen noch Koordinaten und schreibt keine Anfrage-Protokolle. Gegen Missbrauch zählt er die Anfragen pro anonymer Kauf-ID für einen Tag. Cloudflare und Google sind nach dem EU-US Data Privacy Framework zertifiziert; darauf stützt sich die Übermittlung in die USA.</p>
 
 <h2>Käufe</h2>
 <p>Käufe wickeln Apple oder Google ab. RevenueCat, Inc. (USA) prüft deinen Pro-Status mit einer anonymen ID und erhält keinen Namen, keine E-Mail und keine Kalenderdaten. Für die Übermittlung in die USA gelten die EU-Standardvertragsklauseln.</p>
