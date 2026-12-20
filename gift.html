@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Wakeline Pro, geschenkt</title>
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+<style>
+  .steps { margin: 0; padding-left: 22px; }
+  .steps li { margin: 10px 0; }
+  .code { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin: 12px 0 4px; }
+  .code output { font: 700 22px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 0.06em; color: var(--text); background: #0E0C18; border-radius: 12px; padding: 10px 14px; word-break: break-all; }
+  .btn { display: inline-block; border: 0; border-radius: 999px; padding: 12px 20px; font-family: inherit; font-weight: 600; font-size: 16px; line-height: 1.2; white-space: nowrap; cursor: pointer; text-decoration: none; }
+  .steps > li > .btn { display: table; margin-top: 10px; }
+  .btn.primary { background: var(--accent); color: #1A1020; }
+  .btn.ghost { background: #2C2742; color: var(--text); }
+  .card h2 { margin-top: 0; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body><main>
+<header class="site"><img src="icon.png" alt=""><a href="./">Wakeline</a></header>
+<h1 id="title">Wakeline Pro, geschenkt</h1>
+<p class="lead" id="lead">Du bekommst Wakeline Pro für immer geschenkt: Live-Verkehr, Erinnerung zum Losgehen und Planung eine Woche im Voraus.</p>
+
+<section class="card" id="android" hidden>
+  <h2 data-t="androidTitle">Android</h2>
+  <ol class="steps">
+    <li><span data-t="installAndroid">Installiere Wakeline aus Google Play.</span> <a class="btn ghost" id="playStore" href="https://play.google.com/store/apps/details?id=app.wakeline.mobile" data-t="openPlay">Google Play öffnen</a></li>
+    <li><span data-t="redeemAndroid">Löse deinen Code ein. Der Knopf öffnet Google Play mit dem Code schon eingetragen.</span>
+      <div class="code"><output id="androidCode"></output><button class="btn ghost" type="button" data-copy="androidCode" data-t="copy">Kopieren</button></div>
+      <a class="btn primary" id="androidRedeem" href="https://play.google.com/redeem" data-t="redeemPlay">Code in Google Play einlösen</a>
+    </li>
+    <li data-t="doneAndroid">Öffne Wakeline. Pro ist dann aktiv. Falls nicht: Einstellungen → Käufe wiederherstellen.</li>
+  </ol>
+</section>
+
+<section class="card" id="ios" hidden>
+  <h2 data-t="iosTitle">iPhone</h2>
+  <ol class="steps">
+    <li><span data-t="installIos">Installiere Wakeline aus dem App Store.</span> <a class="btn ghost" id="appStore" href="#" data-t="openAppStore" hidden>App Store öffnen</a><span id="appStoreSoon" data-t="appStoreSoon"> Wakeline kommt bald in den App Store.</span></li>
+    <li><span data-t="redeemIos">Öffne Wakeline → Einstellungen → Gutscheincode einlösen und gib diesen Code ein:</span>
+      <div class="code"><output id="iosCode"></output><button class="btn ghost" type="button" data-copy="iosCode" data-t="copy">Kopieren</button></div>
+      <a class="btn primary" id="iosRedeem" href="#" data-t="redeemApple" hidden>Code im App Store einlösen</a>
+    </li>
+  </ol>
+</section>
+
+<p id="noCode" hidden data-t="noCode">In diesem Link steckt kein Code. Frag bitte nach einem neuen Link.</p>
+
+<footer><a href="./">Wakeline</a><a href="privacy.html">Privacy / Datenschutz</a><a href="terms.html">Terms / Nutzungsbedingungen</a><a href="support.html">Support</a><a href="impressum.html">Impressum</a></footer>
+</main>
+<script>
+(function () {
+  // Fill these in once Wakeline is live in the App Store.
+  var APP_STORE_URL = '';
+  var APPLE_APP_ID = '';
+
+  var en = {
+    title: 'Wakeline Pro, on the house',
+    lead: 'You get Wakeline Pro for life: live traffic, a reminder when to leave and alarms planned a week ahead.',
+    leadFrom: '{from} gives you Wakeline Pro for life: live traffic, a reminder when to leave and alarms planned a week ahead.',
+    androidTitle: 'Android',
+    installAndroid: 'Install Wakeline from Google Play.',
+    openPlay: 'Open Google Play',
+    redeemAndroid: 'Redeem your code. The button opens Google Play with the code filled in.',
+    copy: 'Copy',
+    copied: 'Copied',
+    redeemPlay: 'Redeem in Google Play',
+    doneAndroid: 'Open Wakeline and Pro is active. If not: Settings → Restore purchases.',
+    iosTitle: 'iPhone',
+    installIos: 'Install Wakeline from the App Store.',
+    openAppStore: 'Open the App Store',
+    appStoreSoon: ' Wakeline is coming to the App Store soon.',
+    redeemIos: 'Open Wakeline → Settings → Redeem a gift code and enter this code:',
+    redeemApple: 'Redeem in the App Store',
+    noCode: 'This link has no code in it. Please ask for a new link.'
+  };
+  var de = {
+    title: 'Wakeline Pro, geschenkt',
+    lead: 'Du bekommst Wakeline Pro für immer geschenkt: Live-Verkehr, Erinnerung zum Losgehen und Planung eine Woche im Voraus.',
+    leadFrom: '{from} schenkt dir Wakeline Pro für immer: Live-Verkehr, Erinnerung zum Losgehen und Planung eine Woche im Voraus.',
+    copied: 'Kopiert'
+  };
+
+  var german = /^de\b/i.test(navigator.language || '');
+
+  var params = new URLSearchParams(location.search);
+  var valid = /^[A-Za-z0-9-]{4,64}$/;
+  var androidCode = valid.test(params.get('android') || '') ? params.get('android') : '';
+  var iosCode = valid.test(params.get('ios') || '') ? params.get('ios') : '';
+  var from = (params.get('from') || '').replace(/[\u0000-\u001f<>]/g, '').slice(0, 40);
+
+  if (!german) {
+    document.documentElement.lang = 'en';
+    document.querySelectorAll('[data-t]').forEach(function (el) {
+      var value = en[el.getAttribute('data-t')];
+      if (value) el.textContent = value;
+    });
+    document.getElementById('title').textContent = en.title;
+    document.title = en.title;
+  }
+  var lead = from ? (german ? de.leadFrom : en.leadFrom).replace('{from}', from) : (german ? de.lead : en.lead);
+  document.getElementById('lead').textContent = lead;
+
+  var ua = navigator.userAgent || '';
+  var onAndroid = /Android/i.test(ua);
+  var onIos = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document);
+
+  var android = document.getElementById('android');
+  var ios = document.getElementById('ios');
+  // On a phone, show only its own store when the link has codes for both.
+  var showAndroid = !!androidCode && !(onIos && iosCode);
+  var showIos = !!iosCode && !(onAndroid && androidCode);
+  if (showAndroid) {
+    android.hidden = false;
+    document.getElementById('androidCode').textContent = androidCode;
+    document.getElementById('androidRedeem').href = 'https://play.google.com/redeem?code=' + encodeURIComponent(androidCode);
+  }
+  if (showIos) {
+    ios.hidden = false;
+    document.getElementById('iosCode').textContent = iosCode;
+    if (APP_STORE_URL) {
+      var store = document.getElementById('appStore');
+      store.href = APP_STORE_URL;
+      store.hidden = false;
+      document.getElementById('appStoreSoon').hidden = true;
+    }
+    if (APPLE_APP_ID) {
+      var redeem = document.getElementById('iosRedeem');
+      redeem.href = 'https://apps.apple.com/redeem?ctx=offercodes&id=' + encodeURIComponent(APPLE_APP_ID) + '&code=' + encodeURIComponent(iosCode);
+      redeem.hidden = false;
+    }
+  }
+  if (android.hidden && ios.hidden) document.getElementById('noCode').hidden = false;
+  // The phone's own section comes first when both are shown.
+  if (onIos && !ios.hidden) ios.parentNode.insertBefore(ios, android);
+
+  document.querySelectorAll('[data-copy]').forEach(function (button) {
+    button.addEventListener('click', function () {
+      var value = document.getElementById(button.getAttribute('data-copy')).textContent;
+      if (!navigator.clipboard) return;
+      navigator.clipboard.writeText(value).then(function () {
+        button.textContent = german ? de.copied : en.copied;
+      });
+    });
+  });
+})();
+</script>
+</body></html>
