@@ -4,11 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wakeline privacy policy / Datenschutzerklärung</title>
+<meta name="description" content="Privacy policy of Wakeline: your calendar stays on your phone; what the Pro features send and to whom.">
+<meta name="theme-color" content="#0E0C18">
 <link rel="icon" href="favicon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body><main>
-<header class="site"><img src="icon.png" alt=""><a href="./">Wakeline</a></header>
+<header class="site"><img src="icon.png" alt="" width="40" height="40"><a href="./">Wakeline</a></header>
 <h1>Privacy policy</h1>
 <p>Last updated: 20 December 2026 · <a href="#de">Deutsche Fassung</a></p>
 <p class="lead">Wakeline is built so that your personal data stays on your phone. It has no account, no analytics, no advertising and no tracking.</p>
@@ -22,12 +24,21 @@
 <tr><td>Calendar events (title, time, location)</td><td>Find the appointment you need to get up for earliest and calculate your wake-up time</td><td>Stays on your device</td></tr>
 <tr><td>Home location (saved once, or an address you type)</td><td>Starting point for travel times</td><td>Stays on your device, except for live travel times below</td></tr>
 <tr><td>Appointment address and home coordinates (Pro only)</td><td>Live travel time</td><td><strong>iPhone:</strong> Apple Maps (Apple's privacy policy applies). <strong>Android:</strong> our routes server, which asks the Google Routes API and stores nothing</td></tr>
+<tr><td>Your home position, rounded to about 1&nbsp;km (Pro, weather buffer)</td><td>Wake you earlier when snow, ice, storm or heavy rain is forecast</td><td>Our server, which asks MET Norway (Norwegian Meteorological Institute) for the forecast</td></tr>
+<tr><td>Your train: departure and arrival station and the arrival time (Pro, only if you set up a train)</td><td>Wake you earlier when your train is late or cancelled</td><td>Our server, which asks Deutsche Bahn (DB InfraGO AG) for the departures of these stations</td></tr>
+<tr><td>Your coming alarms and leave times, the title of the next appointment</td><td>Home and lock screen widgets</td><td>Stay on your device (shared only with Wakeline's own widget; the lock screen never shows titles)</td></tr>
 <tr><td>Purchase status and an anonymous app user ID</td><td>Unlock Pro</td><td>RevenueCat and Apple or Google</td></tr>
 </table>
 <p>Legal basis: Art. 6(1)(b) GDPR, because the data is needed to provide the app's features you use. We do not sell data or share it with anyone except the services named here, and only for the purpose stated.</p>
 
-<h2>Routes server (Android Pro)</h2>
-<p>For live travel times on Android, the app sends your home coordinates, the appointment address, the travel mode, the arrival time and your anonymous purchase ID to our server, which runs at Cloudflare, Inc. (USA). Like every internet connection, this also transmits your IP address. The server checks your Pro status with RevenueCat, asks Google's Routes API for the travel time and returns it. It stores neither addresses nor coordinates and writes no request logs. To prevent misuse, it counts requests per anonymous purchase ID for one day. Cloudflare and Google are certified under the EU-U.S. Data Privacy Framework, on which transfers to the USA are based.</p>
+<h2>Our server (Pro)</h2>
+<p>Our server runs at Cloudflare, Inc. (USA) and only answers Pro users. Like every internet connection, a request transmits your IP address. With each request the app sends your anonymous purchase ID; the server checks your Pro status with RevenueCat. It writes no request logs. To prevent misuse, it counts requests per anonymous purchase ID for one day.</p>
+<ul>
+<li><strong>Live travel times (Android):</strong> the app sends your home coordinates, the appointment address, the travel mode and the arrival time. The server asks Google's Routes API for the travel time, returns it and stores neither addresses nor coordinates.</li>
+<li><strong>Weather buffer:</strong> the app sends your home position rounded to about 1&nbsp;km. The server asks MET Norway for the forecast and keeps it for that area until MET publishes a new one (usually under an hour), without any link to you.</li>
+<li><strong>Train delays:</strong> the app sends the two stations of your train and the arrival time. The server asks Deutsche Bahn for the departures and arrivals of these stations and keeps each departure board for one minute, without any link to you.</li>
+</ul>
+<p>Cloudflare and Google are certified under the EU-U.S. Data Privacy Framework, on which transfers to the USA are based. MET Norway (Norway) and Deutsche Bahn (Germany) are in the European Economic Area.</p>
 
 <h2>Purchases</h2>
 <p>Purchases are handled by Apple or Google. RevenueCat, Inc. (USA) checks your Pro status with an anonymous ID; it receives no name, email or calendar data. Transfers to the USA are covered by the EU Standard Contractual Clauses.</p>
@@ -38,6 +49,7 @@
 <h2>Your rights</h2>
 <p>You can ask for access to, correction or deletion of your data, restrict or object to processing, and complain to a data protection authority. Because the app stores your data only on your phone, you can delete all of it by uninstalling Wakeline. You can withdraw calendar, location, alarm and notification access at any time in your phone's settings.</p>
 
+<section lang="de">
 <h1 id="de" style="margin-top:72px">Datenschutzerklärung</h1>
 <p>Stand: 20. Dezember 2026</p>
 <p class="lead">Wakeline ist so gebaut, dass deine Daten auf deinem Handy bleiben. Es gibt kein Konto, keine Analyse, keine Werbung und kein Tracking.</p>
@@ -51,12 +63,21 @@
 <tr><td>Kalendertermine (Titel, Zeit, Ort)</td><td>Den Termin finden, für den du am frühesten aufstehen musst, und die Weckzeit berechnen</td><td>Bleiben auf deinem Gerät</td></tr>
 <tr><td>Wohnort (einmal gespeichert oder als Adresse eingegeben)</td><td>Startpunkt für Fahrzeiten</td><td>Bleibt auf deinem Gerät, außer für Live-Fahrzeiten (unten)</td></tr>
 <tr><td>Terminadresse und Koordinaten des Wohnorts (nur Pro)</td><td>Live-Fahrzeit</td><td><strong>iPhone:</strong> Apple Karten (es gilt Apples Datenschutzerklärung). <strong>Android:</strong> unser Routen-Server, der die Google Routes API fragt und nichts speichert</td></tr>
+<tr><td>Dein Wohnort, auf etwa 1&nbsp;km gerundet (Pro, Wetterpuffer)</td><td>Früher wecken, wenn Schnee, Glätte, Sturm oder Starkregen angesagt sind</td><td>Unser Server, der MET Norway (Norwegisches Meteorologisches Institut) nach der Vorhersage fragt</td></tr>
+<tr><td>Dein Zug: Start- und Zielbahnhof und die Ankunftszeit (Pro, nur wenn du einen Zug eingerichtet hast)</td><td>Früher wecken, wenn dein Zug Verspätung hat oder ausfällt</td><td>Unser Server, der die Deutsche Bahn (DB InfraGO AG) nach den Abfahrten dieser Bahnhöfe fragt</td></tr>
+<tr><td>Deine nächsten Wecker und Losgehzeiten, der Titel des nächsten Termins</td><td>Widgets auf Home- und Sperrbildschirm</td><td>Bleiben auf deinem Gerät (nur für das Wakeline-Widget freigegeben; der Sperrbildschirm zeigt nie Titel)</td></tr>
 <tr><td>Kaufstatus und eine anonyme App-Nutzer-ID</td><td>Pro freischalten</td><td>RevenueCat sowie Apple oder Google</td></tr>
 </table>
 <p>Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO, weil die Daten für die Funktionen nötig sind, die du nutzt. Wir verkaufen keine Daten und geben sie nur an die genannten Dienste für den genannten Zweck weiter.</p>
 
-<h2>Routen-Server (Android Pro)</h2>
-<p>Für Live-Fahrzeiten unter Android sendet die App die Koordinaten deines Wohnorts, die Terminadresse, das Verkehrsmittel, die Ankunftszeit und deine anonyme Kauf-ID an unseren Server, der bei Cloudflare, Inc. (USA) läuft. Wie bei jeder Internetverbindung wird dabei auch deine IP-Adresse übertragen. Der Server prüft bei RevenueCat, ob du Pro hast, fragt die Routes API von Google nach der Fahrzeit und gibt sie zurück. Er speichert weder Adressen noch Koordinaten und schreibt keine Anfrage-Protokolle. Gegen Missbrauch zählt er die Anfragen pro anonymer Kauf-ID für einen Tag. Cloudflare und Google sind nach dem EU-US Data Privacy Framework zertifiziert; darauf stützt sich die Übermittlung in die USA.</p>
+<h2>Unser Server (Pro)</h2>
+<p>Unser Server läuft bei Cloudflare, Inc. (USA) und antwortet nur Pro-Nutzern. Wie bei jeder Internetverbindung wird dabei deine IP-Adresse übertragen. Mit jeder Anfrage sendet die App deine anonyme Kauf-ID; der Server prüft bei RevenueCat, ob du Pro hast. Er schreibt keine Anfrage-Protokolle. Gegen Missbrauch zählt er die Anfragen pro anonymer Kauf-ID für einen Tag.</p>
+<ul>
+<li><strong>Live-Fahrzeiten (Android):</strong> Die App sendet die Koordinaten deines Wohnorts, die Terminadresse, das Verkehrsmittel und die Ankunftszeit. Der Server fragt die Routes API von Google nach der Fahrzeit, gibt sie zurück und speichert weder Adressen noch Koordinaten.</li>
+<li><strong>Wetterpuffer:</strong> Die App sendet deinen Wohnort, auf etwa 1&nbsp;km gerundet. Der Server fragt MET Norway nach der Vorhersage und hält sie für dieses Gebiet bereit, bis MET eine neue veröffentlicht (meist unter einer Stunde), ohne Bezug zu dir.</li>
+<li><strong>Zugverspätungen:</strong> Die App sendet die beiden Bahnhöfe deines Zugs und die Ankunftszeit. Der Server fragt die Deutsche Bahn nach den Abfahrten und Ankünften dieser Bahnhöfe und hält jede Anzeigetafel eine Minute bereit, ohne Bezug zu dir.</li>
+</ul>
+<p>Cloudflare und Google sind nach dem EU-US Data Privacy Framework zertifiziert; darauf stützt sich die Übermittlung in die USA. MET Norway (Norwegen) und die Deutsche Bahn (Deutschland) sitzen im Europäischen Wirtschaftsraum.</p>
 
 <h2>Käufe</h2>
 <p>Käufe wickeln Apple oder Google ab. RevenueCat, Inc. (USA) prüft deinen Pro-Status mit einer anonymen ID und erhält keinen Namen, keine E-Mail und keine Kalenderdaten. Für die Übermittlung in die USA gelten die EU-Standardvertragsklauseln.</p>
@@ -66,5 +87,6 @@
 
 <h2>Deine Rechte</h2>
 <p>Du kannst Auskunft, Berichtigung oder Löschung deiner Daten verlangen, die Verarbeitung einschränken lassen oder ihr widersprechen und dich bei einer Datenschutzaufsichtsbehörde beschweren. Da die App deine Daten nur auf deinem Handy speichert, löschst du alles, indem du Wakeline deinstallierst. Kalender-, Standort-, Wecker- und Mitteilungszugriff kannst du jederzeit in den Einstellungen deines Handys entziehen.</p>
+</section>
 <footer><a href="./">Wakeline</a><a href="privacy.html">Privacy / Datenschutz</a><a href="terms.html">Terms / Nutzungsbedingungen</a><a href="support.html">Support</a><a href="impressum.html">Impressum</a><a href="press.html">Presse / Press</a></footer>
 </main></body></html>

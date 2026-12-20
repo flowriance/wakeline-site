@@ -22,3 +22,5 @@ td { color: var(--muted); }
 .lead { font-size: 20px; color: var(--muted); }
 footer { margin-top: 56px; font-size: 14px; color: var(--muted); display: flex; gap: 20px; flex-wrap: wrap; }
 footer a { color: var(--muted); }
+.shots { display: flex; gap: 16px; margin: 32px 0 8px; overflow-x: auto; }
+.shots img { width: 240px; max-width: 46%; height: auto; border-radius: 18px; }
