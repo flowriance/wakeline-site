@@ -12,6 +12,7 @@
 <body><main>
 <header class="site"><img src="icon.png" alt="" width="40" height="40"><a href="./">Wakeline</a></header>
 <h1>Support</h1>
+<p><a href="#de" lang="de">Hilfe auf Deutsch</a></p>
 <p>Questions, ideas or an alarm that didn't ring? Write to <a href="mailto:f.werbung@gmail.com">f.werbung@gmail.com</a>. We usually answer within two working days.</p>
 <h2>Common questions</h2>
 <p><strong>The alarm time looks wrong.</strong> Open Wakeline, pull down on the Today screen to refresh, and check your routine under Settings: getting ready, arrive early and your usual commute.</p>
@@ -19,8 +20,8 @@
 <p><strong>Which phones does Wakeline run on?</strong> Android 8 or later, and iPhones with iOS 26 or later. Only since iOS 26 can an app ring a real alarm on a muted iPhone.</p>
 <p><strong>Write to us from the app.</strong> Settings → Contact support adds the app version and permissions to your mail, so we can help faster. It adds no appointments and no addresses.</p>
 <p><strong>Add the widget.</strong> iPhone: touch and hold the home screen or the lock screen, tap Edit or Customise, then add Wakeline. Android: touch and hold the home screen, tap Widgets and choose Wakeline. It shows your next alarm and, once it rang, when to leave.</p>
-<p><strong>Why did my alarm ring earlier than usual?</strong> With Pro, Wakeline wakes you earlier when the traffic is heavy, your usual train is late or cancelled, or snow, ice or a storm is forecast. The Today screen shows the reason.</p>
-<p><strong>Restore Pro on a new phone.</strong> Settings → Restore purchases, signed in to the same Apple ID or Google account.</p>
+<p><strong>Why did my alarm ring earlier than usual?</strong> With Pro, Wakeline wakes you earlier when the traffic is heavy, your usual train is late or cancelled, or snow, black ice or heavy rain is forecast. The Today screen shows the reason.</p>
+<p><strong>Restore Pro on a new phone.</strong> Settings → Restore purchases, signed in to the same Apple Account or Google Account.</p>
 <p><strong>Cancel Pro.</strong> Subscriptions are managed by Apple (Settings → your name → Subscriptions) or Google Play (Play Store → profile → Payments &amp; subscriptions).</p>
 <h2 id="delete-data">Delete your data</h2>
 <p>Wakeline has no account. To have everything deleted:</p>
@@ -30,12 +31,17 @@
 </ol>
 <p>Our server deletes its request counter and your Pro status after one day at the latest. Google and Apple keep their own receipts under their own rules. Deleting your data does not cancel a subscription, so cancel it first.</p>
 <section lang="de">
-<h2>Deutsch</h2>
-<p>Fragen oder Probleme? Schreib an <a href="mailto:f.werbung@gmail.com">f.werbung@gmail.com</a>. Abos verwaltest du bei Apple oder Google Play; „Käufe wiederherstellen“ findest du in den Einstellungen der App.</p>
+<h1 id="de" style="margin-top:72px">Hilfe</h1>
+<p>Fragen, Ideen oder ein Wecker, der nicht geklingelt hat? Schreib an <a href="mailto:f.werbung@gmail.com">f.werbung@gmail.com</a>. Wir antworten meist innerhalb von zwei Werktagen.</p>
+<h2>Häufige Fragen</h2>
+<p><strong>Die Weckzeit stimmt nicht?</strong> Öffne Wakeline, zieh die Ansicht „Heute“ zum Aktualisieren nach unten und prüf in den Einstellungen deine Morgenroutine und die übliche Wegzeit.</p>
 <p><strong>Der Wecker hat auf Android nicht geklingelt?</strong> Erlaube Wakeline in den Handy-Einstellungen „Wecker und Erinnerungen“ und Vollbild-Benachrichtigungen und schalte die Akku-Optimierung für die App aus. Bei Samsung zusätzlich: Einstellungen → Akku → Grenzen der Hintergrundnutzung → Apps, die nie in den Ruhezustand versetzt werden.</p>
 <p><strong>Auf welchen Handys läuft Wakeline?</strong> Ab Android 8 und auf iPhones ab iOS 26. Erst seit iOS 26 kann eine App auf einem stummen iPhone einen echten Wecker klingeln lassen.</p>
+<p><strong>Schreib uns aus der App.</strong> Einstellungen → Support kontaktieren trägt App-Version und Berechtigungen in deine Mail ein, so können wir schneller helfen. Termine und Adressen stehen nicht darin.</p>
 <p><strong>Widget hinzufügen:</strong> iPhone: Halte den Home- oder Sperrbildschirm gedrückt, tippe auf „Bearbeiten“ oder „Anpassen“ und füge Wakeline hinzu. Android: Halte den Startbildschirm gedrückt, tippe auf „Widgets“ und wähle Wakeline. Das Widget zeigt den nächsten Wecker und, sobald er geklingelt hat, wann du losmusst.</p>
-<p><strong>Warum klingelte der Wecker früher?</strong> Mit Pro weckt Wakeline früher bei viel Verkehr, wenn dein Zug Verspätung hat oder ausfällt, oder wenn Schnee, Glätte oder Sturm angesagt sind. Den Grund zeigt der Heute-Bildschirm.</p>
+<p><strong>Warum klingelte der Wecker früher?</strong> Mit Pro weckt Wakeline früher bei viel Verkehr, wenn dein Zug Verspätung hat oder ausfällt, oder wenn Schnee, Glätte oder Starkregen angesagt sind. Den Grund zeigt die Ansicht „Heute“.</p>
+<p><strong>Pro auf einem neuen Handy.</strong> Einstellungen → Käufe wiederherstellen, mit demselben Apple Account oder Google-Konto.</p>
+<p><strong>Pro kündigen.</strong> Abos verwaltest du bei Apple (Einstellungen → dein Name → Abonnements) oder bei Google Play (Play Store → Profilbild → Zahlungen und Abos).</p>
 <h2 id="daten-loeschen">Daten löschen</h2>
 <p>Wakeline hat kein Konto. So lässt du alles löschen:</p>
 <ol>
@@ -45,4 +51,9 @@
 <p>Unser Server löscht seinen Anfragezähler und deinen Pro-Status spätestens nach einem Tag. Google und Apple bewahren ihre eigenen Belege nach ihren Regeln auf. Das Löschen kündigt kein Abo, kündige es also vorher.</p>
 </section>
 <footer><a href="./">Wakeline</a><a href="privacy.html">Privacy / Datenschutz</a><a href="terms.html">Terms / Nutzungsbedingungen</a><a href="support.html">Support</a><a href="impressum.html">Impressum</a><a href="press.html">Presse / Press</a></footer>
-</main></body></html>
+</main>
+<script>
+// German browsers start at the German part.
+if (/^de\b/i.test(navigator.language) && !location.hash) location.replace('#de');
+</script>
+</body></html>

@@ -10,8 +10,11 @@ a { color: var(--accent); }
 header.site { display: flex; align-items: center; gap: 12px; margin-bottom: 40px; }
 header.site img { width: 40px; height: 40px; border-radius: 10px; }
 header.site a { color: var(--text); text-decoration: none; font-weight: 700; font-size: 20px; }
-h1 { font-size: 40px; line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 16px; }
+header.site a.lang { margin-left: auto; padding: 8px 0; color: var(--muted); font-weight: 500; font-size: 16px; }
+h1 { font-size: clamp(28px, 8vw, 40px); line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 16px; }
 h2 { font-size: 22px; margin: 40px 0 8px; }
+/* Long German words must fit on a phone, or the whole page gets wider than the screen. */
+h1, h2 { overflow-wrap: break-word; hyphens: auto; }
 p, li { color: var(--muted); }
 strong { color: var(--text); }
 table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 15px; }
@@ -22,5 +25,39 @@ td { color: var(--muted); }
 .lead { font-size: 20px; color: var(--muted); }
 footer { margin-top: 56px; font-size: 14px; color: var(--muted); display: flex; gap: 20px; flex-wrap: wrap; }
 footer a { color: var(--muted); }
-.shots { display: flex; gap: 16px; margin: 32px 0 8px; overflow-x: auto; }
-.shots img { width: 240px; max-width: 46%; height: auto; border-radius: 18px; }
+.shots { display: flex; gap: 16px; margin: 24px 0 8px; overflow-x: auto; scroll-snap-type: x proximity; }
+.shots img { flex: none; width: 240px; max-width: 62vw; height: auto; border-radius: 18px; scroll-snap-align: start; }
+
+/* Home page */
+main.home { max-width: 960px; }
+.home h1 { hyphens: manual; text-wrap: balance; }
+.hero { display: grid; gap: 40px; justify-items: center; }
+.hero > div { width: 100%; }
+.phone { width: 280px; max-width: 78vw; height: auto; border-radius: 40px; border: 6px solid #2A2540; box-shadow: 0 20px 70px rgba(255,120,70,0.25); }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px; margin: 24px 0; }
+.two .card { margin: 0; }
+.two h2 { margin-top: 0; }
+.two ul { padding-left: 20px; margin: 12px 0 0; }
+.two li { margin: 6px 0; }
+table.sum { margin: 0; font-size: 17px; }
+.sum th, .sum td { padding: 6px 0; border: 0; }
+.sum tr > :first-child { width: 1%; padding-right: 20px; white-space: nowrap; }
+.sum tr:last-child th { color: var(--accent); }
+@media (min-width: 800px) {
+  .hero { grid-template-columns: 1fr auto; align-items: center; }
+  .home h1 { font-size: 48px; }
+  .home .shots img { width: calc((100% - 32px) / 3); }
+}
+
+/* Wide tables become one block per row on phones. */
+@media (max-width: 640px) {
+  .stack tbody, .stack tr, .stack td { display: block; }
+  .stack tr { padding: 14px 0; border-bottom: 1px solid #2C2742; }
+  .stack tr:first-child { display: none; }
+  .stack td { padding: 2px 0; border: 0; }
+  .stack td:first-child { color: var(--text); font-weight: 600; }
+  .stack td:nth-child(2)::before { content: "Purpose: "; color: var(--text); }
+  .stack td:nth-child(3)::before { content: "Where it goes: "; color: var(--text); }
+  .stack td:nth-child(2):lang(de)::before { content: "Zweck: "; }
+  .stack td:nth-child(3):lang(de)::before { content: "Wohin: "; }
+}

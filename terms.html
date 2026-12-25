@@ -12,7 +12,7 @@
 <body><main>
 <header class="site"><img src="icon.png" alt="" width="40" height="40"><a href="./">Wakeline</a></header>
 <h1>Terms of use</h1>
-<p class="lead">Valid from 20 December 2026. Deutsche Fassung weiter unten.</p>
+<p class="lead">Valid from 25 December 2026 · <a href="#de" lang="de">Deutsche Fassung</a></p>
 
 <h2>1. Who provides Wakeline</h2>
 <p>Wakeline is provided by Florian Zimmermann, Balthasar-Neumann-Str. 45, 70437 Stuttgart, Germany (see <a href="impressum.html">Impressum</a>). Contact: <a href="mailto:f.werbung@gmail.com">f.werbung@gmail.com</a>.</p>
@@ -28,7 +28,7 @@
 <ul>
 <li>Subscriptions renew automatically at the end of each period unless you cancel at least 24 hours before it ends.</li>
 <li>If a free trial is offered, the subscription starts and is charged when the trial ends, unless you cancel before.</li>
-<li>You can cancel at any time in your Apple ID settings or in Google Play under Payments &amp; subscriptions. Deleting the app does not cancel a subscription.</li>
+<li>You can cancel at any time in your Apple Account settings or in Google Play under Payments &amp; subscriptions. Deleting the app does not cancel a subscription.</li>
 <li>Pro stays active until the end of the period you paid for.</li>
 </ul>
 
@@ -42,15 +42,21 @@
 <p>We may update these terms when the app changes. The version on this page applies. German law applies; if you are a consumer, the mandatory consumer protection rules of the country where you live still apply. We do not take part in dispute resolution before a consumer arbitration board.</p>
 
 <section lang="de">
-<h2>Deutsch: Nutzungsbedingungen</h2>
+<h1 id="de" style="margin-top:72px">Nutzungsbedingungen</h1>
+<p class="lead">Gültig ab 25. Dezember 2026.</p>
 <p><strong>Anbieter.</strong> Wakeline wird angeboten von Florian Zimmermann, Balthasar-Neumann-Str. 45, 70437 Stuttgart (siehe <a href="impressum.html">Impressum</a>), Kontakt: <a href="mailto:f.werbung@gmail.com">f.werbung@gmail.com</a>.</p>
 <p><strong>Leistung.</strong> Wakeline liest die von dir gewählten Kalender auf deinem Telefon und stellt Wecker anhand deines ersten Termins, deiner Routine und deiner Wegzeit. Die Gratisversion nutzt deinen eingetragenen Arbeitsweg. Wakeline Pro ergänzt Live-Verkehr und ÖPNV-Zeiten, Zugverspätungen und -ausfälle (Deutschland), einen Wetterpuffer und eine Losgeh-Erinnerung.</p>
 <p><strong>Bitte sichere wichtige Termine zusätzlich ab.</strong> Wakeline nutzt das Wecksystem deines Telefons und für Pro Wegzeit-Schätzungen von Kartendiensten sowie Zug- und Wetterdaten der Deutschen Bahn und von MET Norway. Wecker können ausfallen oder zu anderer Zeit klingeln, etwa wenn das Telefon aus ist, der Akku leer ist, Berechtigungen entzogen werden, sich Termine ändern oder Verkehrs-, Zug- oder Wetterdaten falsch sind. Wakeline ist eine Hilfe, keine Garantie. Stell für Termine, die du nicht verpassen darfst, einen zusätzlichen Wecker.</p>
-<p><strong>Wakeline Pro.</strong> Pro gibt es als Monats- oder Jahresabo oder als einmaligen Kauf über den Apple App Store oder Google Play. Die Preise siehst du vor dem Kauf in der App. Zahlung, Abrechnung und Erstattungen laufen über Apple oder Google nach deren Bedingungen. Abos verlängern sich automatisch, wenn du nicht spätestens 24 Stunden vor Ende des Zeitraums kündigst. Ein Gratis-Testzeitraum geht nach Ablauf in ein bezahltes Abo über, wenn du vorher nicht kündigst. Kündigen kannst du jederzeit in den Einstellungen deiner Apple-ID oder in Google Play unter „Zahlungen und Abos“. Das Löschen der App beendet kein Abo. Pro bleibt bis zum Ende des bezahlten Zeitraums aktiv.</p>
+<p><strong>Wakeline Pro.</strong> Pro gibt es als Monats- oder Jahresabo oder als einmaligen Kauf über den Apple App Store oder Google Play. Die Preise siehst du vor dem Kauf in der App. Zahlung, Abrechnung und Erstattungen laufen über Apple oder Google nach deren Bedingungen. Abos verlängern sich automatisch, wenn du nicht spätestens 24 Stunden vor Ende des Zeitraums kündigst. Ein Gratis-Testzeitraum geht nach Ablauf in ein bezahltes Abo über, wenn du vorher nicht kündigst. Kündigen kannst du jederzeit in den Einstellungen deines Apple Accounts oder in Google Play unter „Zahlungen und Abos“. Das Löschen der App beendet kein Abo. Pro bleibt bis zum Ende des bezahlten Zeitraums aktiv.</p>
 <p><strong>Daten.</strong> Wie Wakeline mit Kalender-, Standort- und Kaufdaten umgeht, steht in der <a href="privacy.html">Datenschutzerklärung</a>.</p>
 <p><strong>Haftung.</strong> Wir haften unbeschränkt bei Vorsatz und grober Fahrlässigkeit, bei Verletzung von Leben, Körper oder Gesundheit und nach dem Produkthaftungsgesetz. Bei leichter Fahrlässigkeit haften wir nur bei Verletzung einer wesentlichen Vertragspflicht und begrenzt auf den vertragstypischen, vorhersehbaren Schaden. Im Übrigen ist die Haftung ausgeschlossen. Gesetzliche Gewährleistungsrechte für digitale Produkte bleiben unberührt.</p>
 <p><strong>Änderungen und Recht.</strong> Wir können diese Bedingungen anpassen, wenn sich die App ändert; es gilt die Fassung auf dieser Seite. Es gilt deutsches Recht; zwingende Verbraucherschutzvorschriften deines Wohnsitzlandes bleiben unberührt. Wir nehmen nicht an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teil.</p>
 </section>
 
 <footer><a href="./">Wakeline</a><a href="privacy.html">Privacy / Datenschutz</a><a href="terms.html">Terms / Nutzungsbedingungen</a><a href="support.html">Support</a><a href="impressum.html">Impressum</a><a href="press.html">Presse / Press</a></footer>
-</main></body></html>
+</main>
+<script>
+// German browsers start at the German part.
+if (/^de\b/i.test(navigator.language) && !location.hash) location.replace('#de');
+</script>
+</body></html>

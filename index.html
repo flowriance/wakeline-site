@@ -7,6 +7,9 @@
 <meta name="description" content="Wakeline is an alarm clock for iPhone and Android that sets itself from your first appointment and the trip there, so you sleep as long as possible and still arrive on time.">
 <meta name="theme-color" content="#0E0C18">
 <link rel="canonical" href="https://flowriance.github.io/wakeline-site/">
+<link rel="alternate" hreflang="en" href="https://flowriance.github.io/wakeline-site/">
+<link rel="alternate" hreflang="de" href="https://flowriance.github.io/wakeline-site/de.html">
+<link rel="alternate" hreflang="x-default" href="https://flowriance.github.io/wakeline-site/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Wakeline">
 <meta property="og:title" content="Wakeline: the alarm that reads your calendar">
@@ -19,36 +22,62 @@
 <link rel="icon" href="favicon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
+<script>
+// German browsers get the German page. "./?en", the link from there, stays in English.
+if (/^de\b/i.test(navigator.language) && !location.search) location.replace('de.html');
+</script>
 </head>
-<body><main>
-<header class="site"><img src="icon.png" alt="" width="40" height="40"><a href="./">Wakeline</a></header>
+<body><main class="home">
+<header class="site"><img src="icon.png" alt="" width="40" height="40"><a href="./?en">Wakeline</a><a class="lang" href="de.html" lang="de" hreflang="de">Deutsch</a></header>
+<section class="hero">
+<div>
 <h1>Sleep as long as possible. Still be on time.</h1>
-<p class="lead">Wakeline is an alarm clock for iPhone and Android that sets itself. It reads your first appointment, works out how long the trip takes and rings exactly as late as possible.</p>
-<div class="card">
-<p><strong>08:30</strong> Meeting, Kaiserstraße 1<br>− 10 min arrive early<br>− 32 min by car, live traffic<br>= <strong>07:48</strong> leave<br>− 45 min getting ready<br>= <strong>07:03</strong> alarm</p>
+<p class="lead">Wakeline is an alarm clock that sets itself. It finds your first appointment, allows for the trip there and rings as late as possible.</p>
+<p><strong>Coming in early 2027</strong> to Google Play and the App Store, for Android 8 or later and iPhones with iOS 26 or later.</p>
 </div>
+<img class="phone" src="app-en.jpg" width="720" height="1560" alt="The Today screen in Wakeline: alarm set for 7:02 AM, leave home at 7:47 AM, team stand-up at 8:30 AM">
+</section>
+
+<h2>How Wakeline gets to 7:02</h2>
+<div class="card">
+<table class="sum">
+<tr><th>8:30 AM</th><td>Team stand-up, Kaiserstraße 1</td></tr>
+<tr><td>− 10 min</td><td>to be there early</td></tr>
+<tr><td>− 33 min</td><td>by car, in rush-hour traffic and snow (Pro)</td></tr>
+<tr><th>7:47 AM</th><td>leave home</td></tr>
+<tr><td>− 45 min</td><td>to get ready</td></tr>
+<tr><th>7:02 AM</th><td>the alarm rings</td></tr>
+</table>
+</div>
+
+<div class="two">
+<section class="card">
+<h2>Free</h2>
 <ul>
+<li>Sets the alarms for your whole week, using your usual commute. A long press skips a morning.</li>
+<li>A real alarm that rings on a muted phone, with snooze</li>
 <li>Works with iCloud, Google, Outlook and Exchange calendars</li>
-<li>A real alarm that rings in silent mode, with snooze</li>
-<li>Online meetings need no travel time</li>
-<li>Home screen widgets (and lock screen widgets on iPhone): your next alarm, then when to leave</li>
+<li>Knows online meetings and plans no trip for them</li>
+<li>Widgets for the home screen (on iPhone also the lock screen): your next alarm, then when to leave</li>
 <li>Your calendar is read on your phone, not on a server. No account, no ads, no tracking.</li>
 </ul>
+</section>
+<section class="card">
 <h2>Wakeline Pro</h2>
 <ul>
 <li>Live traffic and public transport times every morning</li>
-<li>Train late or cancelled? Wakeline wakes you in time for the one before (Germany)</li>
-<li>Weather buffer: more time when snow, ice or a storm is on the way</li>
-<li>A “time to leave” reminder</li>
+<li>Train late or cancelled? Wakeline wakes you in time for the one before (Germany).</li>
+<li>Weather buffer: more time for snow, black ice or heavy rain</li>
+<li>A reminder when it is time to leave</li>
 </ul>
-<div class="shots">
-<img src="press/ios-en-1-today.jpg" width="240" height="520" loading="lazy" alt="Today screen: alarm at 7:12, leave home at 7:57 by car with live traffic, team stand-up at 8:30">
-<img src="press/ios-en-2-week.jpg" width="240" height="520" loading="lazy" alt="The week: every morning with its own alarm time, a day without appointments has none">
-</div>
-<p>Coming to the App Store and Google Play in early 2027.</p>
-<section lang="de">
-<h2>Deutsch</h2>
-<p>Wakeline ist ein Wecker für iPhone und Android, der sich selbst stellt: aus deinem ersten Termin und der Fahrzeit, so spät wie möglich. Mit Widgets für den Startbildschirm, auf dem iPhone auch für den Sperrbildschirm. Pro weckt dich früher, wenn dein Zug ausfällt oder Glätte droht. Dein Kalender bleibt auf deinem Handy. Erscheint Anfang 2027.</p>
+<p><strong>€2.99</strong> a month, <strong>€19.99</strong> a year with a 7-day free trial, or <strong>€39.99</strong> once.</p>
 </section>
-<footer><a href="./">Wakeline</a><a href="privacy.html">Privacy / Datenschutz</a><a href="terms.html">Terms / Nutzungsbedingungen</a><a href="support.html">Support</a><a href="impressum.html">Impressum</a><a href="press.html">Presse / Press</a></footer>
+</div>
+
+<div class="shots">
+<img src="press/ios-en-2-train.jpg" width="480" height="1040" loading="lazy" alt="The usual train is cancelled: Wakeline rings at 6:22 AM and names the train before">
+<img src="press/ios-en-3-week.jpg" width="480" height="1040" loading="lazy" alt="The week: every morning has its own alarm time, a day without appointments has none">
+<img src="press/ios-en-5-settings.jpg" width="480" height="1040" loading="lazy" alt="Settings: time to get ready, arrive early, usual commute and how you travel">
+</div>
+<footer><a href="./?en">Wakeline</a><a href="privacy.html">Privacy / Datenschutz</a><a href="terms.html">Terms / Nutzungsbedingungen</a><a href="support.html">Support</a><a href="impressum.html">Impressum</a><a href="press.html">Presse / Press</a></footer>
 </main></body></html>
