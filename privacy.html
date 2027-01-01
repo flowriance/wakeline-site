@@ -12,7 +12,7 @@
 <body><main>
 <header class="site"><img src="icon.png" alt="" width="40" height="40"><a href="./">Wakeline</a></header>
 <h1>Privacy policy</h1>
-<p>Last updated: 27 December 2026 · <a href="#de">Deutsche Fassung</a></p>
+<p>Last updated: 1 January 2027 · <a href="#de">Deutsche Fassung</a></p>
 <p class="lead">Wakeline is built so that your personal data stays on your phone. It has no account, no analytics, no advertising and no tracking.</p>
 
 <h2>Who is responsible</h2>
@@ -25,7 +25,7 @@
 <tr><td>Home location (saved once, or an address you type)</td><td>Starting point for travel times</td><td>Stays on your device, except for the Pro features below. When you set it, your phone's own address search (from Apple or Google) looks the address up once</td></tr>
 <tr><td>Appointment address and home coordinates (Pro only)</td><td>Live travel time</td><td><strong>iPhone:</strong> Apple Maps (Apple's privacy policy applies). <strong>Android:</strong> our routes server, which asks the Google Routes API and stores nothing</td></tr>
 <tr><td>Your home position, rounded to about 1&nbsp;km (Pro, weather buffer)</td><td>Wake you earlier when snow, ice, storm or heavy rain is forecast</td><td>Our server, which asks MET Norway (Norwegian Meteorological Institute) for the forecast</td></tr>
-<tr><td>Your train: departure and arrival station and the arrival time (Pro, only if you set up a train)</td><td>Wake you earlier when your train is late or cancelled</td><td>Our server, which asks Deutsche Bahn (DB InfraGO AG) for the departures of these stations, or, for light rail, tram and bus stops, the journey planner of the state of Baden-Württemberg (NVBW)</td></tr>
+<tr><td>Your train: departure and arrival station and the arrival time (Pro, only if you set up a train)</td><td>Wake you earlier when your train is late or cancelled</td><td>Our server, which asks the journey planner of the state of Baden-Württemberg (NVBW), or, on Android for two railway stations, Deutsche Bahn (DB InfraGO AG)</td></tr>
 <tr><td>Your coming alarms and leave times, the title of the next appointment</td><td>Home and lock screen widgets</td><td>Stay on your device (shared only with Wakeline's own widget, which shows no titles on the lock screen). While an alarm rings, its screen names the appointment</td></tr>
 <tr><td>Purchase status and an anonymous app user ID</td><td>Unlock Pro</td><td>RevenueCat and Apple or Google</td></tr>
 </table>
@@ -36,8 +36,8 @@
 <ul>
 <li><strong>Live travel times (Android):</strong> the app sends your home coordinates, the appointment address, the travel mode and the arrival time. The server asks Google's Routes API for the travel time, returns it and stores neither addresses nor coordinates.</li>
 <li><strong>Weather buffer:</strong> the app sends your home position rounded to about 1&nbsp;km. The server asks MET Norway for the forecast and keeps it for that area until MET publishes a new one (usually under an hour), without any link to you.</li>
-<li><strong>Train delays:</strong> the app sends the two stations of your train and the arrival time. The server asks Deutsche Bahn for the departures and arrivals of these stations and keeps each departure board for one minute, without any link to you.</li>
-<li><strong>Light rail, tram and bus stops:</strong> while you search for a stop, the app sends the text you type, and later your two stops and the arrival time. The server passes them on to the journey planner of Baden-Württemberg (NVBW, <a href="https://www.mobidata-bw.de/dataset/trias">EFA-BW</a>, licence <a href="https://www.govdata.de/dl-de/by-2-0">dl-de/by-2-0</a>) without your user id. It keeps found stops for a week and connections for one minute, without any link to you.</li>
+<li><strong>Train delays between two railway stations (Android):</strong> the app sends the two stations of your train and the arrival time. The server asks Deutsche Bahn for the departures and arrivals of these stations and keeps each departure board for one minute, without any link to you.</li>
+<li><strong>Light rail, tram and bus stops, and on iPhone every station:</strong> while you search for a stop, the app sends the text you type, and later your two stops and the arrival time. The server passes them on to the journey planner of Baden-Württemberg (NVBW, <a href="https://www.mobidata-bw.de/dataset/trias">EFA-BW</a>, licence <a href="https://www.govdata.de/dl-de/by-2-0">dl-de/by-2-0</a>) without your user id. It keeps found stops for a week and connections for one minute, without any link to you.</li>
 </ul>
 <p>Cloudflare and Google are certified under the EU-U.S. Data Privacy Framework, on which transfers to the USA are based. MET Norway (Norway), Deutsche Bahn and NVBW (Germany) are in the European Economic Area.</p>
 
@@ -55,7 +55,7 @@
 
 <section lang="de">
 <h1 id="de" style="margin-top:72px">Datenschutzerklärung</h1>
-<p>Stand: 27. Dezember 2026</p>
+<p>Stand: 1. Januar 2027</p>
 <p class="lead">Wakeline ist so gebaut, dass deine Daten auf deinem Handy bleiben. Es gibt kein Konto, keine Analyse, keine Werbung und kein Tracking.</p>
 
 <h2>Verantwortlich</h2>
@@ -68,7 +68,7 @@
 <tr><td>Wohnort (einmal gespeichert oder als Adresse eingegeben)</td><td>Startpunkt für Fahrzeiten</td><td>Bleibt auf deinem Gerät, außer für die Pro-Funktionen unten. Wenn du ihn einstellst, schlägt die Adresssuche deines Handys (von Apple oder Google) die Adresse einmal nach</td></tr>
 <tr><td>Terminadresse und Koordinaten des Wohnorts (nur Pro)</td><td>Live-Fahrzeit</td><td><strong>iPhone:</strong> Apple Karten (es gilt Apples Datenschutzerklärung). <strong>Android:</strong> unser Routen-Server, der die Google Routes API fragt und nichts speichert</td></tr>
 <tr><td>Dein Wohnort, auf etwa 1&nbsp;km gerundet (Pro, Wetterpuffer)</td><td>Früher wecken, wenn Schnee, Glätte, Sturm oder Starkregen angesagt sind</td><td>Unser Server, der MET Norway (Norwegisches Meteorologisches Institut) nach der Vorhersage fragt</td></tr>
-<tr><td>Dein Zug: Start- und Zielbahnhof und die Ankunftszeit (Pro, nur wenn du einen Zug eingerichtet hast)</td><td>Früher wecken, wenn dein Zug Verspätung hat oder ausfällt</td><td>Unser Server, der die Deutsche Bahn (DB InfraGO AG) nach den Abfahrten dieser Bahnhöfe fragt, bei Haltestellen von Stadtbahn, Tram und Bus die Fahrplanauskunft des Landes Baden-Württemberg (NVBW)</td></tr>
+<tr><td>Dein Zug: Start- und Zielbahnhof und die Ankunftszeit (Pro, nur wenn du einen Zug eingerichtet hast)</td><td>Früher wecken, wenn dein Zug Verspätung hat oder ausfällt</td><td>Unser Server, der die Fahrplanauskunft des Landes Baden-Württemberg (NVBW) fragt, auf Android bei zwei Bahnhöfen die Deutsche Bahn (DB InfraGO AG)</td></tr>
 <tr><td>Deine nächsten Wecker und Losgehzeiten, der Titel des nächsten Termins</td><td>Widgets auf Home- und Sperrbildschirm</td><td>Bleiben auf deinem Gerät (nur für das Wakeline-Widget freigegeben, das auf dem Sperrbildschirm keine Titel zeigt). Während ein Wecker klingelt, nennt sein Bildschirm den Termin</td></tr>
 <tr><td>Kaufstatus und eine anonyme App-Nutzer-ID</td><td>Pro freischalten</td><td>RevenueCat sowie Apple oder Google</td></tr>
 </table>
@@ -79,8 +79,8 @@
 <ul>
 <li><strong>Live-Fahrzeiten (Android):</strong> Die App sendet die Koordinaten deines Wohnorts, die Terminadresse, das Verkehrsmittel und die Ankunftszeit. Der Server fragt die Routes API von Google nach der Fahrzeit, gibt sie zurück und speichert weder Adressen noch Koordinaten.</li>
 <li><strong>Wetterpuffer:</strong> Die App sendet deinen Wohnort, auf etwa 1&nbsp;km gerundet. Der Server fragt MET Norway nach der Vorhersage und hält sie für dieses Gebiet bereit, bis MET eine neue veröffentlicht (meist unter einer Stunde), ohne Bezug zu dir.</li>
-<li><strong>Zugverspätungen:</strong> Die App sendet die beiden Bahnhöfe deines Zugs und die Ankunftszeit. Der Server fragt die Deutsche Bahn nach den Abfahrten und Ankünften dieser Bahnhöfe und hält jede Anzeigetafel eine Minute bereit, ohne Bezug zu dir.</li>
-<li><strong>Haltestellen von Stadtbahn, Tram und Bus:</strong> Während du eine Haltestelle suchst, sendet die App den eingegebenen Text, später deine beiden Haltestellen und die Ankunftszeit. Der Server gibt sie ohne deine Nutzerkennung an die Fahrplanauskunft von Baden-Württemberg weiter (NVBW, <a href="https://www.mobidata-bw.de/dataset/trias">EFA-BW</a>, Lizenz <a href="https://www.govdata.de/dl-de/by-2-0">dl-de/by-2-0</a>). Gefundene Haltestellen hält er eine Woche bereit, Verbindungen eine Minute, ohne Bezug zu dir.</li>
+<li><strong>Zugverspätungen zwischen zwei Bahnhöfen (Android):</strong> Die App sendet die beiden Bahnhöfe deines Zugs und die Ankunftszeit. Der Server fragt die Deutsche Bahn nach den Abfahrten und Ankünften dieser Bahnhöfe und hält jede Anzeigetafel eine Minute bereit, ohne Bezug zu dir.</li>
+<li><strong>Haltestellen von Stadtbahn, Tram und Bus, auf dem iPhone auch alle Bahnhöfe:</strong> Während du eine Haltestelle suchst, sendet die App den eingegebenen Text, später deine beiden Haltestellen und die Ankunftszeit. Der Server gibt sie ohne deine Nutzerkennung an die Fahrplanauskunft von Baden-Württemberg weiter (NVBW, <a href="https://www.mobidata-bw.de/dataset/trias">EFA-BW</a>, Lizenz <a href="https://www.govdata.de/dl-de/by-2-0">dl-de/by-2-0</a>). Gefundene Haltestellen hält er eine Woche bereit, Verbindungen eine Minute, ohne Bezug zu dir.</li>
 </ul>
 <p>Cloudflare und Google sind nach dem EU-US Data Privacy Framework zertifiziert; darauf stützt sich die Übermittlung in die USA. MET Norway (Norwegen), die Deutsche Bahn und die NVBW (Deutschland) sitzen im Europäischen Wirtschaftsraum.</p>
 
